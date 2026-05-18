@@ -1,0 +1,62 @@
+export const strings = {
+  pt: {
+    nav: 'OpenClaw Mission Control',
+    dashboardTab: 'Dashboard',
+    officeTab: 'Escritório 3D',
+    team: 'Status da equipe',
+    agentsOnline: 'agentes online',
+    doneToday: 'Concluídas hoje',
+    cronJobs: 'Cron jobs',
+    health: 'Saúde',
+    systemStable: 'sistema estável',
+    liveActivity: 'Atividade ao vivo',
+    queue: 'Fila',
+    recentActivity: 'Atividade recente',
+    dailyDigest: 'Resumo do dia',
+    operations: 'Operação',
+    systemHealth: 'Saúde do sistema',
+    nextCron: 'Próximo em 12m',
+    language: 'Idioma',
+    officeInfo: 'Office 3D separado do dashboard principal',
+    teamFooter: 'Arquimedes trabalhando · Hermes aguardando · Sophia descansando · Radar em revisão',
+    queueItems: ['Revisar dashboard', 'Atualizar docs', 'Fechar cron', 'Sincronizar memória'],
+    dailyLine: '7 tarefas feitas · 2 bloqueadas · 1 aguardando revisão',
+    cronList: ['Digest diário · 08:00', 'Sincronizar memória · 12:30', 'Check-in · 18:00'],
+    labels: {
+      working: 'Trabalhando',
+      sleeping: 'Dormindo',
+      idle: 'Ocioso',
+      task: 'Em tarefa'
+    }
+  },
+  en: {
+    nav: 'OpenClaw Mission Control',
+    dashboardTab: 'Dashboard',
+    officeTab: '3D Office',
+    team: 'Team status',
+    agentsOnline: 'agents online',
+    doneToday: 'Done today',
+    cronJobs: 'Cron jobs',
+    health: 'Health',
+    systemStable: 'system stable',
+    liveActivity: 'Live activity',
+    queue: 'Queue',
+    recentActivity: 'Recent activity',
+    dailyDigest: 'Daily digest',
+    operations: 'Operations',
+    systemHealth: 'System health',
+    nextCron: 'Next in 12m',
+    language: 'Language',
+    officeInfo: '3D office separated from the main dashboard',
+    teamFooter: 'Arquimedes working · Hermes waiting · Sophia resting · Radar under review',
+    queueItems: ['Review dashboard', 'Update docs', 'Finish cron', 'Sync memory'],
+    dailyLine: '7 tasks done · 2 blocked · 1 waiting review',
+    cronList: ['Daily digest · 08:00', 'Memory sync · 12:30', 'Check-in · 18:00'],
+    labels: {
+      working: 'Working',
+      sleeping: 'Sleeping',
+      idle: 'Idle',
+      task: 'In task'
+    }
+  }
+};
